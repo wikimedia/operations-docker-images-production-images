@@ -1,3 +1,9 @@
+php8.3-cli (8.3.37-1-20261122) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Sun, 22 Nov 2026 06:00:20 +0000
+
 php8.3-cli (8.3.37-1) wikimedia; urgency=high
 
   * Update to php 8.3.37
