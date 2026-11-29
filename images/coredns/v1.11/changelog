@@ -1,3 +1,9 @@
+coredns1.11 (1.11.3-2-20261129) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Sun, 29 Nov 2026 06:00:18 +0000
+
 coredns1.11 (1.11.3-2-20261122) wikimedia; urgency=medium
 
   * Weekly rebuild.

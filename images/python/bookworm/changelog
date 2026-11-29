@@ -1,3 +1,9 @@
+python3-bookworm (0.0.3-20261129) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Sun, 29 Nov 2026 06:00:11 +0000
+
 python3-bookworm (0.0.3-20261122) wikimedia; urgency=medium
 
   * Weekly rebuild.

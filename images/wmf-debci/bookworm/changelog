@@ -1,3 +1,9 @@
+wmf-debci-bookworm (0.0.3-20261129) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Sun, 29 Nov 2026 06:00:25 +0000
+
 wmf-debci-bookworm (0.0.3-20261122) wikimedia; urgency=medium
 
   * Weekly rebuild.

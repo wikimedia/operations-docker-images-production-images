@@ -1,3 +1,9 @@
+nutcracker (0.0.5-20261129) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Sun, 29 Nov 2026 06:00:29 +0000
+
 nutcracker (0.0.5-20261122) wikimedia; urgency=medium
 
   * Weekly rebuild.

@@ -1,3 +1,9 @@
+kubectl (1.23.14-4-20261129) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Sun, 29 Nov 2026 06:00:25 +0000
+
 kubectl (1.23.14-4-20261122) wikimedia; urgency=medium
 
   * Weekly rebuild.

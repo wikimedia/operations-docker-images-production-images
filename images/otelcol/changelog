@@ -1,3 +1,9 @@
+otelcol (0.102.0-2-20261129) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Sun, 29 Nov 2026 06:00:07 +0000
+
 otelcol (0.102.0-2-20261122) wikimedia; urgency=medium
 
   * Weekly rebuild.
