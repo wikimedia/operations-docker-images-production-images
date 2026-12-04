@@ -4,7 +4,7 @@
 # and then moves them to a destination directory.
 #
 # Usage:
-#   ./maven-download.sh <group_id> <artifact_id> <version> [dest_dir=./] [maven_mirror_base_uri=https://repo1.maven.org/maven2] [maven_keyserver=hkps://keyserver.ubuntu.com']
+#   ./maven-download.sh <group_id> <artifact_id> <version> [dest_dir=./] [maven_keyserver=hkps://keyserver.ubuntu.com'] [maven_keyserver=hkps://keyserver.ubuntu.com']
 #
 # Example:
 # Download my-artifact-id-1.2.0.jar and install it into /my/dest/dir
@@ -14,10 +14,10 @@ group_id=$1
 artifact_id=$2
 version=$3
 dest_dir=${4:-"$(pwd)"}
-maven_mirror_base_uri=${5:-'https://repo1.maven.org/maven2'}
 # PGP Keyserver for verifying signatures of .jars downloaded from maven
 # Maven central uses keyserver.ubuntu.com.
-maven_keyserver=${6:-'hkps://keyserver.ubuntu.com'}
+maven_keyserver=${5:-'hkps://keyserver.ubuntu.com'}
+maven_mirror_base_uri=${6:-'https://repo1.maven.org/maven2'}
 
 
 artifact_filename="${artifact_id}-${version}.jar"

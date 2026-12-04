@@ -1,0 +1,4 @@
+Package: flink1
+Description: The Flink binary distribution (1.20.x LTS)
+Depends: openjdk-17-jre
+Maintainer: Data Platform Engineering <data-platform-engineering@wikimedia.org>
