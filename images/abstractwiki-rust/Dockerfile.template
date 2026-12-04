@@ -39,14 +39,14 @@ RUN git clone "$CARGO_CHEF_REPO" /tmp/cargo-chef \
 # with the rustc version (see that repo's refresh.sh). wasi-libc supplies the
 # self-contained crt objects + libc.a (not SVH-bound). The wasm linker is
 # rust-lld from the version-locked rust-llvm package (its /usr/bin/rust-lld
-# tracks the LLVM this rustc was built with, currently lld-21); rustc looks for
+# tracks the LLVM this rustc was built with, currently lld-22); rustc looks for
 # it in the sysroot bin, so we symlink it there.
 # std is built with -Cembed-bitcode=yes to match rustup's distributed std, so
 # downstream fat-LTO release builds can fold it into their LTO unit -- a plain
 # build-std omits bitcode and breaks LTO, and disabling LTO downstream is not an
 # option as it would change the shipped interpreter's size/perf profile.
 ARG RUST_STD_VENDOR_REPO=https://gitlab.wikimedia.org/repos/abstract-wiki/vendored-rust-std.git
-ARG RUST_STD_VENDOR_REF=v1.96.1-wikimedia
+ARG RUST_STD_VENDOR_REF=v1.98.1-wikimedia
 RUN set -eux; \
     host="$(rustc -vV | sed -n 's/^host: //p')"; \
     install -d "/usr/lib/rustlib/$host/bin"; \
