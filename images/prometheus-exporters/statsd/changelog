@@ -1,3 +1,9 @@
+prometheus-statsd-exporter (0.26.1-2-20261206) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Sun, 06 Dec 2026 06:00:13 +0000
+
 prometheus-statsd-exporter (0.26.1-2-20261129) wikimedia; urgency=medium
 
   * Weekly rebuild.

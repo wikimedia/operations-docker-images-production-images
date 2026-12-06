@@ -1,3 +1,9 @@
+openjdk-21-jre (21.0.13-20261206) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Sun, 06 Dec 2026 06:00:31 +0000
+
 openjdk-21-jre (21.0.13-20261129) wikimedia; urgency=medium
 
   * Weekly rebuild.

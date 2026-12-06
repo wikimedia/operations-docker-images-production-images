@@ -1,3 +1,9 @@
+golang1.25 (1.25-20261206) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Sun, 06 Dec 2026 06:00:36 +0000
+
 golang1.25 (1.25-20261129) wikimedia; urgency=medium
 
   * Weekly rebuild.

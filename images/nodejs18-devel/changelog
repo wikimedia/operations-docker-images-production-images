@@ -1,3 +1,9 @@
+nodejs18-devel (0.0.1-20261206) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Sun, 06 Dec 2026 06:00:12 +0000
+
 nodejs18-devel (0.0.1-20261129) wikimedia; urgency=medium
 
   * Weekly rebuild.

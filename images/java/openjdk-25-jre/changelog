@@ -1,3 +1,9 @@
+openjdk-25-jre (25.0.5-1-20261206) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Sun, 06 Dec 2026 06:00:30 +0000
+
 openjdk-25-jre (25.0.5-1-20261129) wikimedia; urgency=medium
 
   * Weekly rebuild.

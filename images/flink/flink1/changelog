@@ -1,3 +1,9 @@
+flink1 (1.20.5-wmf1-20261206) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Sun, 06 Dec 2026 06:00:23 +0000
+
 flink1 (1.20.5-wmf1-20261204) wikimedia; urgency=medium
 
   * Backport of flink package to flink1
