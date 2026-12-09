@@ -1,3 +1,9 @@
+helm-state-metrics (0.2.0-2-20261209) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Wed, 09 Dec 2026 14:58:05 +0000
+
 helm-state-metrics (0.2.0-2-20261206) wikimedia; urgency=medium
 
   * Weekly rebuild.

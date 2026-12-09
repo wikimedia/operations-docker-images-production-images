@@ -1,3 +1,9 @@
+ceph (18.2.8-wmf1-20261209) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Wed, 09 Dec 2026 14:58:01 +0000
+
 ceph (18.2.8-wmf1-20261206) wikimedia; urgency=medium
 
   * Weekly rebuild.

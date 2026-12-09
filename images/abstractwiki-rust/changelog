@@ -1,3 +1,9 @@
+abstractwiki-rust (1.98.1-20261209) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Wed, 09 Dec 2026 14:58:20 +0000
+
 abstractwiki-rust (1.98.1) wikimedia; urgency=high
 
    Bump to rustc 1.98.1 from trixie-backports, with new vendored std libs.

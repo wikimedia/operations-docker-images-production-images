@@ -1,3 +1,9 @@
+openjdk-17-jdk (17.0.16-1-20261209) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Wed, 09 Dec 2026 14:58:17 +0000
+
 openjdk-17-jdk (17.0.16-1-20261206) wikimedia; urgency=medium
 
   * Weekly rebuild.

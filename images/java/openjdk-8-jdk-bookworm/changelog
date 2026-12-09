@@ -1,3 +1,9 @@
+openjdk-8-jdk-bookworm (8.462-1-20261209) wikimedia; urgency=medium
+
+  * Weekly rebuild.
+
+ -- Image build Bot <root@wikimedia.org>  Wed, 09 Dec 2026 14:58:16 +0000
+
 openjdk-8-jdk-bookworm (8.462-1-20261206) wikimedia; urgency=medium
 
   * Weekly rebuild.
