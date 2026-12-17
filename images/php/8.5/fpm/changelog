@@ -1,4 +1,4 @@
-php8.5-fpm (8.5.13-1-20261213-s1) wikimedia; urgency=high
+php8.5-fpm (8.5.14-1) wikimedia; urgency=high
 
    Refresh for update in parent image php8.5*:
    Update to php 8.5_8.5.14-1+wmf12u1
